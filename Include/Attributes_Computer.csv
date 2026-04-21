@@ -1,0 +1,18 @@
+﻿FriendlyName,Key,Type
+Object Type,ObjectType,Meta
+Source OU,SourceOU,Meta
+Export Date,ExportDate,Meta
+Name,Name,AD
+DNS Host Name,DNSHostName,AD
+Operating System,OperatingSystem,AD
+OS Version,OperatingSystemVersion,AD
+IPv4 Address,IPv4Address,AD
+Enabled,Enabled,AD
+Last Logon Date,LastLogonDate,AD
+When Created,WhenCreated,AD
+When Changed,WhenChanged,AD
+Description,Description,AD
+Distinguished Name,DistinguishedName,AD
+Canonical Name,CanonicalName,AD
+ms-MCS-AdmPwd Expiration (legacy),ms-Mcs-AdmPwdExpirationTime,AD
+LAPS Password Expiration (new),msLAPS-PasswordExpirationTime,AD

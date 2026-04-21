@@ -1,0 +1,36 @@
+﻿FriendlyName,Key,Type
+Object Type,ObjectType,Meta
+Source OU,SourceOU,Meta
+Export Date,ExportDate,Meta
+Given Name,Name,AD
+Display Name,DisplayName,AD
+First Name,GivenName,AD
+Last Name,Surname,AD
+SamAccountName,SamAccountName,AD
+Logon Script,ScriptPath,AD
+Home Directory,HomeDirectory,AD
+Home Drive,HomeDrive,AD
+User Principal Name (UPN),UserPrincipalName,AD
+E-mail,Mail,AD
+SMTP/Proxy Addresses (all),ProxyAddresses,AD
+Description,Description,AD
+Department,Department,AD
+Company,Company,AD
+Job Title,Title,AD
+Manager DN,Manager,AD
+Office,physicalDeliveryOfficeName,AD
+Street,StreetAddress,AD
+City,l,AD
+State/Province,st,AD
+Postal Code,PostalCode,AD
+Country/Region Code,c,AD
+Office Phone,telephoneNumber,AD
+Mobile Phone,mobile,AD
+Enabled,Enabled,AD
+Account Expiration Date,AccountExpirationDate,AD
+Locked Out,LockedOut,AD
+Last Logon Date,LastLogonDate,AD
+When Created,WhenCreated,AD
+When Changed,WhenChanged,AD
+Distinguished Name,DistinguishedName,AD
+Canonical Name,CanonicalName,AD
